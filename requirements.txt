@@ -1,0 +1,5 @@
+
+langchain==0.3.27
+langchain-ollama==0.3.6
+sympy
+streamlit
